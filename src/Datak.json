@@ -1,0 +1,142 @@
+[
+       {
+          "id":1 ,
+          "title": "Mini Olive | Floral Pleated Skirt ",
+          "price":59 ,
+          "quantity": 1,
+          "thumbnail": "/img/a1.png"
+        },
+        {
+          "id":2 ,
+          "title": "Mini Olive | Blossom Dress ",
+          "price": 79,
+          "quantity": 1,
+          "thumbnail": "/img/a2.png"
+        },
+        {
+          "id":3 ,
+          "title": "Mini Olive | Spring Wind Jacket ",
+          "price": 99,
+          "quantity": 1,
+          "thumbnail": "/img/a3.png"
+        },
+        {
+          "id":4 ,
+          "title": "Mini Olive | Jane Flower Skirt, Light",
+          "price": 66,
+          "quantity": 1,
+          "thumbnail": "/img/a4.png"
+        },
+        {
+          "id":5 ,
+          "title": "Mini Olive | Floral Pleated Skirt ",
+          "price":59 ,
+          "quantity": 1,
+          "thumbnail": "/img/a19.png"
+        },
+        {
+          "id":6 ,
+          "title": "Mini Olive | Wide Denim Jean, Light",
+          "price":49 ,
+          "quantity": 1,
+          "thumbnail": "/img/a6.png"
+        },
+        {
+          "id": 7,
+          "title": "Mini Olive | Cotton Balloon Pants ",
+          "price": 69,
+          "quantity": 1,
+          "thumbnail": "/img/a7.png"
+        },
+        {
+          "id":8 ,
+          "title": "Mini Olive | Wide Denim Jean, Mid ",
+          "price":88 ,
+          "quantity": 1,
+          "thumbnail": "/img/a20.png"
+        },
+        {
+          "id":9 ,
+          "title": "Mini Olive | Square Collar Floral Blouse ",
+          "price": 28,
+          "quantity": 1,
+          "thumbnail": "/img/a9.png"
+        },
+        {
+          "id": 10,
+          "title": "Mini Olive | Cotton Mini Skirt ",
+          "price":34 ,
+          "quantity": 1,
+          "thumbnail": "/img/a10.png"
+        },
+        {
+          "id":11 ,
+          "title": "Mini Olive | Cotton Cable Jumper, Ivory",
+          "price": 45,
+          "quantity": 1,
+          "thumbnail": "/img/a11.png"
+        },
+        {
+          "id": 12,
+          "title": "Mini Olive | Hachi Cardigan ",
+          "price":24 ,
+          "quantity": 1,
+          "thumbnail": "/img/a12.png"
+        },
+        {
+          "id": 13,
+          "title": "Mini Olive | Dana Pinafore Dress ",
+          "price": 33,
+          "quantity": 1,
+          "thumbnail": "/img/a13.png"
+        },
+        {
+          "id": 14,
+          "title": "Mini Olive | Cotton Lace Dress, Ivory",
+          "price":69 ,
+          "quantity": 1,
+          "thumbnail": "/img/a14.png"
+        },
+        {
+          "id":15 ,
+          "title": "Mini Olive | Wild Flower Dress, ",
+          "price": 39,
+          "quantity": 1,
+          "thumbnail": "/img/a15.png"
+        },
+        {
+          "id": 16,
+          "title": "Mini Olive | Moco Lace Skirt ",
+          "price": 41,
+          "quantity": 1,
+          "thumbnail": "/img/a16.png"
+        },
+        {
+          "id": 17,
+          "title": "Mini Olive | Floral Pleated Skirt ",
+          "price": 19,
+          "quantity": 1,
+          "thumbnail": "/img/a17.png"
+        },
+        {
+          "id":18 ,
+          "title": "Mini Olive | Yuha Cotton Short",
+          "price": 25,
+          "quantity": 1,
+          "thumbnail": "/img/a18.png"
+        },
+        {
+          "id":19 ,
+          "title": "Mini Olive | Jane Flower Skirt",
+          "price":44 ,
+          "quantity": 1,
+          "thumbnail": "/img/a5.png"
+        },
+        {
+          "id": 20,
+          "title": "Mini Olive | Gingham Check Skirt, Black",
+          "price":39 ,
+          "quantity": 1,
+          "thumbnail": "/img/a8.png"
+        }  
+    ]

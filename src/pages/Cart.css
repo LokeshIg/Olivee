@@ -1,0 +1,94 @@
+/* ✅ Main container */
+.cart-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+
+/* ✅ BIG Home button + center alignment */
+.cart-header {
+  width: 100%;
+  display: flex;
+  justify-content: start;
+  margin-bottom: 25px;
+  
+
+}
+
+.home-link {
+  font-size: 24px;
+  font-weight: bold;
+  padding: 15px 40px;
+  color: #ffffff;
+  background: #000;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.home-link:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* ✅ No cart message */
+.no-cart {
+  text-align: center;
+  font-size: 28px;
+  margin-top: 50px;
+  color: #000;
+}
+
+/* ✅ Cart layout */
+.cart-content {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* ✅ Left product area */
+.cart-left {
+  flex: 2;
+}
+
+/* ✅ Right summary STICKY */
+.cart-right {
+  flex: 1;
+  position: sticky;
+  top: 20px;    /* ✅ Sticky effect */
+  height: fit-content;
+}
+
+/* ✅ Small summary box */
+.cart-summary {
+  padding: 15px;
+  background: #fff;
+  border-radius: 10px;
+  width: 100%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+.cart-summary h5 {
+  font-size: 18px; /* ✅ smaller size */
+  margin-bottom: 8px;
+}
+
+/* ✅ Checkout button */
+.checkout-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  background: #333;
+}

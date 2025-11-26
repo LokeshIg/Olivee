@@ -1,0 +1,101 @@
+/* 🌐 Outer container */
+.div-container {
+  width: 100%;
+  padding: 40px 60px;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: #fff;
+}
+
+/* 📦 Message at the top */
+.div-container h2 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #333;
+  background: #51b7e7;
+  border: 1px solid #eee;
+  padding: 15px 10px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  line-height: 14px;
+}
+
+/* 🛍 Product Grid */
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  justify-items: center;
+}
+
+/* Example product card styling */
+.product-container .product-card {
+  width: 100%;
+  max-width: 340px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-container .product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* 💻 Tablet */
+@media (max-width: 1024px) {
+  .div-container {
+    padding: 30px 40px;
+  }
+
+  .product-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .div-container h2 {
+    font-size: 15px;
+    margin-bottom: 25px;
+  }
+}
+
+/* 📱 Mobile */
+@media (max-width: 768px) {
+  .div-container {
+    padding: 20px;
+  }
+
+  .div-container h2 {
+    font-size: 14px;
+    line-height: 1.4;
+    padding: 12px;
+  }
+
+  .product-container {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .product-container .product-card {
+    max-width: 100%;
+  }
+}
+
+/* 📲 Small Mobile */
+@media (max-width: 480px) {
+  .div-container {
+    padding: 15px;
+  }
+
+  .div-container h2 {
+    font-size: 13px;
+    padding: 10px;
+    border-radius: 6px;
+  }
+
+  .product-container {
+    gap: 15px;
+  }
+}
